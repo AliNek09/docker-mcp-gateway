@@ -1,0 +1,14 @@
+{
+  // "github.copilot.advanced": {
+  //   "debug.overrideEngine": "gpt-4"
+  // },
+  // "github.copilot.chat.mcp.enabled": true,
+  // "github.copilot.chat.mcp.servers": {
+  //   "mcp-gateway": {
+  //     "type": "sse",
+  //     "url": "http://localhost:7350/sse",
+  //     "timeout": 600000
+  //   }
+  // },
+  "terminal.integrated.defaultProfile.windows": "Ubuntu (WSL)"
+}

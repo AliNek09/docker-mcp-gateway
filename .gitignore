@@ -24,7 +24,6 @@ mcp/servers/*/.docker/
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
