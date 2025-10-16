@@ -74,4 +74,4 @@ env/
 .LSOverride
 *.bak
 *.swp
-*~
+*~mcp/secrets/github_token
