@@ -1,0 +1,32 @@
+{
+    "project": {
+      "name": "MCP Collection", 
+      "version": "1.2.0",
+      "purpose": "Centralized MCP infrastructure running in WSL 2 Docker environment (not Windows Docker Desktop)",
+      "motivation": "Avoid Windows Docker Desktop and run everything natively in WSL 2 Linux Docker for better performance and reliability"
+    },
+    "environment": {
+      "primary": "WSL 2 (Ubuntu) with native Linux Docker",
+      "avoid": "Windows Docker Desktop application",
+      "reason": "Better performance, native Linux environment, no GUI overhead"
+    },
+    "architecture": {
+      "clients": ["GitHub Copilot CLI", "VS Code Copilot"], 
+      "mcp_servers_approach": "DOCKER_BUILD_FROM_SOURCE_IN_WSL",
+      "build_method": "Docker images built from GitHub source code directly in WSL 2",
+      "gateway_type": "Docker MCP Gateway v2 running in WSL 2 Docker"
+    },
+    "infrastructure": {
+      "docker_host": "WSL 2 native Docker engine",
+      "file_system": "WSL 2 Linux filesystem",
+      "network": "WSL 2 Docker networking",
+      "volumes": "WSL 2 Linux paths mounted in containers"
+    },
+    "goals": [
+      "Run entire MCP stack in WSL 2 native Docker (no Windows Docker Desktop)",
+      "Self-hosted MCP servers built as Docker containers in WSL",
+      "All MCP servers built from source in WSL 2 environment",
+      "Single MCP gateway serving both clients from WSL 2",
+      "Native Linux performance without Windows overhead"
+    ]
+  }

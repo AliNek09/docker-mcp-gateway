@@ -1,0 +1,78 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# MCP Servers (imported from external repos - users should clone/build separately)
+mcp/servers/github/
+mcp/servers/playwright/
+mcp/servers/docker-gateway/
+
+# MCP server-specific env files
+mcp/servers/*/.env
+
+# Docker volumes and build artifacts
+mcp/servers/*/node_modules/
+mcp/servers/*/dist/
+mcp/servers/*/build/
+
+# Docker build cache
+mcp/servers/*/.docker/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git-related
+.git/
+.gitmodules
+
+# Docker files (but keep Dockerfiles for reference)
+mcp/servers/*/Dockerfile.bak
+mcp/servers/*/.dockerignore
+
+# Build outputs
+*.tar
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+logs/
+docker-logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Node package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+
+# IDE caches
+.cache/
+.eslintcache
+
+# OS temp files
+.AppleDouble
+.LSOverride
+*.bak
+*.swp
+*~

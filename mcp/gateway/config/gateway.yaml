@@ -1,0 +1,34 @@
+# Custom MCP Catalog for our self-built servers
+# Format matches docker-gateway catalog specification
+# GitHub token is passed via environment variable from docker-compose.yml
+
+registry:
+  github:
+    description: GitHub MCP server providing repository management, issues, PRs, and code search capabilities
+    title: GitHub MCP Server
+    type: server
+    image: mcp-server-github:latest
+    env:
+      - name: GITHUB_PERSONAL_ACCESS_TOKEN
+        value: ${GITHUB_PERSONAL_ACCESS_TOKEN}
+        # ⚠️  WARNING: This token is loaded from environment variable
+        # Before running, set: export GITHUB_PERSONAL_ACCESS_TOKEN=your_token_here
+        # Get your token at: https://github.com/settings/tokens
+        # Required scopes: repo, read:user, read:org, gist
+
+  playwright:
+    description: Playwright MCP server for browser automation, web scraping, and testing with Firefox, Chromium, and WebKit
+    title: Playwright MCP Server
+    type: server
+    image: mcp-server-playwright:latest
+
+  # desktop-commander:
+  #   description: Desktop Commander MCP server for file operations and system commands
+  #   title: Desktop Commander MCP Server
+  #   type: server
+  #   image: mcp-server-desktop-commander:latest
+  #   volumes:
+  #     - /home/armstrong:/workspace:ro
+  #     - /var/run/docker.sock:/var/run/docker.sock
+
+

@@ -1,0 +1,52 @@
+{
+  "role": "user",
+  "content": "Generate two comprehensive documents: PLAN.md and TECH.md for setting up a centralized MCP infrastructure that supports both GitHub Copilot CLI and GitHub Copilot in VS Code.",
+  "context": {
+    "task_type": "MCP Infrastructure Documentation",
+    "environment": "WSL 2 with Docker",
+    "supported_clients": [
+      "GitHub Copilot CLI",
+      "GitHub Copilot in VS Code"
+    ],
+    "architecture": "Single MCP Gateway serving both clients",
+    "reference_links": [
+      "https://docs.docker.com/ai/mcp-catalog-and-toolkit/catalog/",
+      "https://github.com/docker/mcp-gateway",
+      "https://github.com/features/copilot/cli",
+      "https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp/extend-copilot-chat-with-mcp",
+      "https://code.visualstudio.com/docs/copilot/customization/mcp-servers"
+    ]
+  },
+  "deliverables": {
+    "PLAN.md": {
+      "purpose": "High-level overview, goals, and project structure",
+      "sections": [
+        "Project Overview",
+        "Goals and Objectives", 
+        "System Architecture",
+        "Client Support Matrix",
+        "Directory Structure",
+        "Implementation Phases"
+      ]
+    },
+    "TECH.md": {
+      "purpose": "Technical implementation details and commands",
+      "sections": [
+        "Prerequisites",
+        "WSL 2 Setup Commands",
+        "Docker Compose Configuration",
+        "MCP Gateway Setup",
+        "Client Configuration Files",
+        "Environment Variables",
+        "Management Scripts",
+        "Troubleshooting"
+      ]
+    }
+  },
+  "requirements": {
+    "focus": "MCP infrastructure setup only - no application development",
+    "compatibility": "Both GitHub Copilot CLI and VS Code Copilot",
+    "structure": "Single docker-compose.yml with all MCP servers",
+    "location": "Centralized ~/mcp-collection directory in WSL 2"
+  }
+}

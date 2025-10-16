@@ -1,0 +1,26 @@
+# docker-compose.yml
+
+services:
+  mcp-gateway:
+    build:
+      context: ./servers/docker-gateway
+      dockerfile: Dockerfile
+    image: mcp-gateway-custom:latest
+    container_name: mcp-gateway
+    command: 
+      - --catalog=/config/gateway.yaml
+      - --servers=github,playwright
+      - --transport=sse
+      - --port=7350
+    ports:
+      - "0.0.0.0:7350:7350"
+    volumes:
+      - ./gateway/config:/config:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
+    networks:
+      - mcpnet
+
+networks:
+  mcpnet:
+    driver: bridge
